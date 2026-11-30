@@ -56,6 +56,12 @@ value trajectory. We report the regimes where Span barely helps.
 
 ## Real-data grounding
 
+**Real serial ctDNA (Dec 2026): `results/real-data-2026-12.md`.** Pre-registered, on
+public TRACERx (350 patients) and metastatic HR+ breast (24 patients) data, the
+detector ties the per-draw ctDNA call; it does not beat it. Read that before quoting
+anything from this README externally.
+
+
 `gbsg2_benchmark.py`: on **686 real breast-cancer patients** (GBSG-2), the deep
 competing-risks survival backbone matches the standard Cox model (C-index
 **0.67 vs 0.68**) and cleanly separates real outcomes into risk groups — proof
