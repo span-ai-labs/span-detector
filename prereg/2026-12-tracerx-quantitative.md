@@ -152,3 +152,34 @@ never detected) and 0.17 ppm for the full model. Everything else is unchanged.
 Both versions are run and reported. The amended `f0` is the primary D1 and D2;
 the original pooled `f0` is reported alongside as "original spec". The decision
 rule is applied to both, and the write-up says which one any quoted number uses.
+
+## Addendum C1 (2026-11-30): Mouhanna et al., Int J Cancer 2025 (PDM-MBC)
+
+Written before running any detector on this dataset. Seen so far: the dataset's
+structure and, while checking that the PDF parses, the first three patient blocks
+(101, 104, 107) including their imaging results.
+
+- Data: Supplementary Data S1 (PDF), Table 3, doi 10.1002/ijc.35292. HR+ MBC, first-
+  line aromatase inhibitor + CDK4/6 inhibitor, personalised SiMSen-Seq panels.
+  Licence: article published under CC BY 4.0 (article-level statement; the
+  supplement is not named separately, so written confirmation from Wiley is needed
+  before any commercial use beyond method validation). Copy and sha256 in
+  `data/mouhanna2025/`.
+- Parsed per draw: day from C1d1, plasma mL, total ctDNA molecules/mL, imaging result.
+  Column assignment by text position; every patient block is checked by eye against
+  the PDF text and any patient that cannot be parsed unambiguously is excluded and
+  named.
+- Cohort: draws on day >= 28 (after the early-response window); progression = day of
+  the first scan read PD; progressors keep draws on or before that day (the PD-day
+  draw counts, with lead 0). Non-progressors = no PD scan in the table.
+- Observation: pseudo-count `x = molecules/mL * plasma mL`, Poisson with exposure =
+  plasma mL; no LoD censoring (the assay reports molecule counts directly, so D1 here
+  is the "full" variant). H0 `f0` = median per-patient MLE among non-progressors.
+  H1, grids and score as in Part A (r per day as above; A grid 0.01 to 1e5 molecules/mL).
+- D0 = total molecules/mL at the draw. Thresholds for D0 and D1: smallest value with
+  <= 10% of non-progressors alarming, calibrated **in sample** (no held-out half is
+  possible at this size; optimistic for both detectors equally).
+- Endpoints: share of progressors flagged >= 56 days (8 weeks) before the PD scan
+  (Wilson 95% CI), any-lead share, per-patient leads, D1 minus D0 paired, achieved
+  false-alarm rate. Fewer than 20 progressors, so descriptive only: no "beats" or
+  "loses" verdict is drawn from it.
