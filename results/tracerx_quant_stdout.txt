@@ -1,0 +1,64 @@
+cohort: 350 patients, 131 relapsed, 2183 draws; excluded {'R1/R2 margin': 36, 'synchronous primary': 19, 'no usable post-op draw': 26}
+Part B: faint 12/42  clean 18/1483  RR 23.5 [12.060172575765884, 47.59852197802194]
+  splits 100/200  51s
+  splits 200/200  78s
+  bootstrap 100/1000  30s
+  bootstrap 200/1000  57s
+  bootstrap 300/1000  77s
+  bootstrap 400/1000  94s
+  bootstrap 500/1000  112s
+  bootstrap 600/1000  129s
+  bootstrap 700/1000  147s
+  bootstrap 800/1000  166s
+  bootstrap 900/1000  184s
+  bootstrap 1000/1000  202s
+
+splits: early sensitivity (median [2.5-97.5])
+  snapshot           54% [34%-65%]  any 70%  FAR 9%
+  snapshot+faint     54% [34%-66%]  any 70%  FAR 9%
+  CP-Q               54% [33%-63%]  any 70%  FAR 9%
+  CP-Q-full          54% [33%-66%]  any 70%  FAR 9%
+  CP-Q orig-f0       39% [27%-53%]  any 59%  FAR 7%
+  CP-Q-full orig-f0  39% [27%-54%]  any 60%  FAR 7%
+  CP-Q M=5           54% [33%-63%]  any 70%  FAR 9%
+  CP-Q M=9           54% [33%-63%]  any 70%  FAR 9%
+  CP-Q growth-only   54% [33%-63%]  any 70%  FAR 9%
+  CP-Q               minus snapshot +0.0% [-4.4%, +3.0%]
+  CP-Q-full          minus snapshot +0.0% [-3.3%, +4.9%]
+  CP-Q orig-f0       minus snapshot -13.6% [-30.8%, +0.0%]
+  CP-Q-full orig-f0  minus snapshot -13.3% [-28.6%, +0.0%]
+  snapshot+faint     minus snapshot +0.0% [+0.0%, +4.8%]
+  CP-Q M=5           minus snapshot +0.0% [-4.4%, +3.0%]
+  CP-Q M=9           minus snapshot +0.0% [-4.4%, +3.0%]
+  CP-Q growth-only   minus snapshot +0.0% [-4.4%, +3.0%]
+
+bootstrap: early sensitivity (median [2.5-97.5])
+  snapshot           52% [25%-68%]  any 68%  FAR 9%
+  snapshot+faint     53% [25%-70%]  any 69%  FAR 9%
+  CP-Q               52% [24%-68%]  any 68%  FAR 9%
+  CP-Q-full          53% [25%-71%]  any 69%  FAR 9%
+  CP-Q orig-f0       38% [21%-58%]  any 58%  FAR 6%
+  CP-Q-full orig-f0  38% [21%-60%]  any 59%  FAR 6%
+  CP-Q M=5           52% [24%-68%]  any 68%  FAR 9%
+  CP-Q M=9           52% [24%-68%]  any 68%  FAR 9%
+  CP-Q growth-only   52% [24%-68%]  any 68%  FAR 9%
+  CP-Q               minus snapshot +0.0% [-6.2%, +3.6%]
+  CP-Q-full          minus snapshot +0.0% [-5.4%, +7.8%]
+  CP-Q orig-f0       minus snapshot -12.7% [-34.3%, +0.0%]
+  CP-Q-full orig-f0  minus snapshot -11.8% [-33.8%, +0.0%]
+  snapshot+faint     minus snapshot +0.0% [+0.0%, +7.0%]
+  CP-Q M=5           minus snapshot +0.0% [-6.2%, +3.6%]
+  CP-Q M=9           minus snapshot +0.0% [-6.2%, +3.6%]
+  CP-Q growth-only   minus snapshot +0.0% [-6.2%, +3.6%]
+
+verdicts (bootstrap CI): {
+ "CP-Q": "no detectable difference",
+ "CP-Q-full": "no detectable difference",
+ "CP-Q orig-f0": "no detectable difference",
+ "CP-Q-full orig-f0": "no detectable difference",
+ "snapshot+faint": "non-inferior (no detectable difference)",
+ "CP-Q M=5": "no detectable difference",
+ "CP-Q M=9": "no detectable difference",
+ "CP-Q growth-only": "no detectable difference"
+}
+saved -> results/tracerx_quant.json
