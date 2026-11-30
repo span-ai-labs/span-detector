@@ -133,3 +133,22 @@ progressors flagged >= 8 weeks before radiological progression, patient-bootstra
 Everything is reported whatever it shows. No constant in this file is changed after
 results are seen; if one has to change (for example a bug), the original and the
 changed result are both reported.
+
+## Amendment 1 (2026-11-30, before any detector in this file was run against outcomes)
+
+While testing the code on the full cohort's non-relapsers (no outcome comparison
+involved), the pre-registered pooled MLE of `f0` came out at 33 ppm (censored
+model) and 32 ppm (full model). A constant-fraction Poisson MLE is a weighted mean
+of ppm, so a handful of non-relapsers with persistently high ppm set the
+"background" for everyone, far above most LoDs (median 1.7 ppm). That makes H0 an
+incoherent description of "no tumour signal": most low-level detections would score
+as *below* background.
+
+Change, fixed now: `f0` = the **median of per-patient MLEs** over the
+calibration-half non-relapsers (floor 1e-4 ppm, the grid minimum). On the full
+non-relapser set this is 1e-4 ppm for the censored model (most non-relapsers are
+never detected) and 0.17 ppm for the full model. Everything else is unchanged.
+
+Both versions are run and reported. The amended `f0` is the primary D1 and D2;
+the original pooled `f0` is reported alongside as "original spec". The decision
+rule is applied to both, and the write-up says which one any quoted number uses.
