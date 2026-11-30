@@ -1,0 +1,409 @@
+{
+  "prereg": "prereg/2026-12-tracerx-quantitative.md, Addendum C1",
+  "source": "Mouhanna et al., Int J Cancer 2025, doi 10.1002/ijc.35292, Data S1 Table 3 (CC BY 4.0)",
+  "descriptive_only": true,
+  "f0": 0.0001,
+  "parse_notes": {
+    "101": [
+      "Scan 3 dropped (value missing)"
+    ],
+    "107": [
+      "Scan 3 dropped (value missing)"
+    ],
+    "109": [
+      "Scan 2 dropped (value missing)"
+    ],
+    "113": [
+      "Scan 9 dropped (value missing)"
+    ],
+    "126": [
+      "Scan 1 dropped (value missing)"
+    ]
+  },
+  "results": {
+    "snapshot": {
+      "threshold": 19.200000000000003,
+      "early": 4,
+      "any": 10,
+      "n_prog": 13,
+      "false_alarms": 1,
+      "n_non": 11,
+      "early_sens": 0.3076923076923077,
+      "early_wilson95": [
+        0.12680497161618087,
+        0.5763111218666236
+      ],
+      "far": 0.09090909090909091,
+      "per_patient": {
+        "101": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "104": {
+          "alarm_col": "Scan 5",
+          "alarm_day": 406.0,
+          "lead_d": 0.0
+        },
+        "107": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "109": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "110": {
+          "alarm_col": "Scan 4",
+          "alarm_day": 322.0,
+          "lead_d": 0.0
+        },
+        "113": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "114": {
+          "alarm_col": "Scan 1",
+          "alarm_day": 70.0,
+          "lead_d": 0.0
+        },
+        "115": {
+          "alarm_col": "Scan 4b",
+          "alarm_day": 409.0,
+          "lead_d": 0.0
+        },
+        "116": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "118": {
+          "alarm_col": "C2d1",
+          "alarm_day": 31.0,
+          "lead_d": 207.0
+        },
+        "119": {
+          "alarm_col": "C2d1",
+          "alarm_day": 30.0,
+          "lead_d": 748.0
+        },
+        "121": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "123": {
+          "alarm_col": "C2d1",
+          "alarm_day": 29.0,
+          "lead_d": 139.0
+        },
+        "124": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "125": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "126": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "201": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "202": {
+          "alarm_col": "Scan 4",
+          "alarm_day": 352.0,
+          "lead_d": 0.0
+        },
+        "203": {
+          "alarm_col": "C2d1",
+          "alarm_day": 28.0
+        },
+        "205": {
+          "alarm_col": "C2d1",
+          "alarm_day": 28.0,
+          "lead_d": 14.0
+        },
+        "206": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "207": {
+          "alarm_col": "C2d1",
+          "alarm_day": 28.0,
+          "lead_d": 203.0
+        },
+        "208": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "213": {
+          "alarm_col": null,
+          "alarm_day": null
+        }
+      }
+    },
+    "CP-Q": {
+      "threshold": 1718.0316986079013,
+      "early": 4,
+      "any": 9,
+      "n_prog": 13,
+      "false_alarms": 1,
+      "n_non": 11,
+      "early_sens": 0.3076923076923077,
+      "early_wilson95": [
+        0.12680497161618087,
+        0.5763111218666236
+      ],
+      "far": 0.09090909090909091,
+      "per_patient": {
+        "101": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "104": {
+          "alarm_col": "Scan 5",
+          "alarm_day": 406.0,
+          "lead_d": 0.0
+        },
+        "107": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "109": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "110": {
+          "alarm_col": "Scan 4",
+          "alarm_day": 322.0,
+          "lead_d": 0.0
+        },
+        "113": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "114": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "115": {
+          "alarm_col": "Scan 4b",
+          "alarm_day": 409.0,
+          "lead_d": 0.0
+        },
+        "116": {
+          "alarm_col": null,
+          "alarm_day": null,
+          "lead_d": null
+        },
+        "118": {
+          "alarm_col": "C2d1",
+          "alarm_day": 31.0,
+          "lead_d": 207.0
+        },
+        "119": {
+          "alarm_col": "C2d1",
+          "alarm_day": 30.0,
+          "lead_d": 748.0
+        },
+        "121": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "123": {
+          "alarm_col": "C2d1",
+          "alarm_day": 29.0,
+          "lead_d": 139.0
+        },
+        "124": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "125": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "126": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "201": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "202": {
+          "alarm_col": "Scan 4",
+          "alarm_day": 352.0,
+          "lead_d": 0.0
+        },
+        "203": {
+          "alarm_col": "C2d1",
+          "alarm_day": 28.0
+        },
+        "205": {
+          "alarm_col": "C2d1",
+          "alarm_day": 28.0,
+          "lead_d": 14.0
+        },
+        "206": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "207": {
+          "alarm_col": "C2d1",
+          "alarm_day": 28.0,
+          "lead_d": 203.0
+        },
+        "208": {
+          "alarm_col": null,
+          "alarm_day": null
+        },
+        "213": {
+          "alarm_col": null,
+          "alarm_day": null
+        }
+      }
+    },
+    "paper rule (Table 4B, as published)": {
+      "early": 7,
+      "n_prog": 13,
+      "early_sens": 0.5384615384615384,
+      "early_wilson95": [
+        0.2914343243183205,
+        0.7679424569851186
+      ],
+      "false_alarms": 2,
+      "n_non": 11,
+      "per_patient": {
+        "101": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "104": {
+          "rise_col": "Scan 3",
+          "rise_day": 238.0,
+          "lead_d": 168.0
+        },
+        "107": {
+          "rise_col": "Scan 7",
+          "rise_day": 679.0,
+          "lead_d": 231.0
+        },
+        "109": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "110": {
+          "rise_col": "Scan 4",
+          "rise_day": 322.0,
+          "lead_d": 0.0
+        },
+        "113": {
+          "rise_col": "Scan 7",
+          "rise_day": 574.0,
+          "lead_d": 450.0
+        },
+        "114": {
+          "rise_col": "Scan 1",
+          "rise_day": 70.0,
+          "lead_d": 0.0
+        },
+        "115": {
+          "rise_col": "Scan 4b",
+          "rise_day": 409.0,
+          "lead_d": 0.0
+        },
+        "116": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "118": {
+          "rise_col": "Scan 1",
+          "rise_day": 72.0,
+          "lead_d": 166.0
+        },
+        "119": {
+          "rise_col": "Scan 8",
+          "rise_day": 658.0,
+          "lead_d": 120.0
+        },
+        "121": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "123": {
+          "rise_col": "Scan 2",
+          "rise_day": null,
+          "lead_d": null
+        },
+        "124": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "125": {
+          "rise_col": "Scan 4",
+          "rise_day": 350.0,
+          "lead_d": null
+        },
+        "126": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "201": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "202": {
+          "rise_col": "Scan 3b",
+          "rise_day": 244.0,
+          "lead_d": 108.0
+        },
+        "203": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "205": {
+          "rise_col": "Scan 1",
+          "rise_day": 42.0,
+          "lead_d": 0.0
+        },
+        "206": {
+          "rise_col": "Scan 4",
+          "rise_day": 440.0,
+          "lead_d": null
+        },
+        "207": {
+          "rise_col": "C2d1",
+          "rise_day": 28.0,
+          "lead_d": 203.0
+        },
+        "208": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        },
+        "213": {
+          "rise_col": null,
+          "rise_day": null,
+          "lead_d": null
+        }
+      },
+      "note": "123's rise is listed at 'Scan 2', a column the parsed table does not show"
+    }
+  }
+}

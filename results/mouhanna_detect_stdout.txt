@@ -1,0 +1,19 @@
+24 patients, 13 progressors, 11 without PD; f0 = 0.0001 molecules/mL
+  snapshot                               early (>= 56 d) 4/13 [13%-58%]  false alarms 1/11
+  CP-Q                                   early (>= 56 d) 4/13 [13%-58%]  false alarms 1/11
+  paper rule (Table 4B, as published)    early (>= 56 d) 7/13 [29%-77%]  false alarms 2/11
+   104 PD d406: snapshot lead 0.0, CP-Q lead 0.0, paper 168.0
+   107 PD d910: snapshot lead None, CP-Q lead None, paper 231.0
+   110 PD d322: snapshot lead 0.0, CP-Q lead 0.0, paper 0.0
+   113 PD d1024: snapshot lead None, CP-Q lead None, paper 450.0
+   114 PD d70: snapshot lead 0.0, CP-Q lead None, paper 0.0
+   115 PD d409: snapshot lead 0.0, CP-Q lead 0.0, paper 0.0
+   116 PD d688: snapshot lead None, CP-Q lead None, paper None
+   118 PD d238: snapshot lead 207.0, CP-Q lead 207.0, paper 166.0
+   119 PD d778: snapshot lead 748.0, CP-Q lead 748.0, paper 120.0
+   123 PD d168: snapshot lead 139.0, CP-Q lead 139.0, paper None
+   202 PD d352: snapshot lead 0.0, CP-Q lead 0.0, paper 108.0
+   205 PD d42: snapshot lead 14.0, CP-Q lead 14.0, paper 0.0
+   207 PD d231: snapshot lead 203.0, CP-Q lead 203.0, paper 203.0
+parse notes: {'101': ['Scan 3 dropped (value missing)'], '107': ['Scan 3 dropped (value missing)'], '109': ['Scan 2 dropped (value missing)'], '113': ['Scan 9 dropped (value missing)'], '126': ['Scan 1 dropped (value missing)']}
+saved -> results/mouhanna_detect.json
