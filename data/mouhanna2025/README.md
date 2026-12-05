@@ -11,4 +11,7 @@
   supplement is covered.
 - Setting: HR+ metastatic breast cancer, first-line aromatase inhibitor + CDK4/6
   inhibitor, serial personalised ctDNA (SiMSen-Seq), imaging every ~12 weeks.
-- Unmodified copy. Parsed tables go in `results/`.
+- Not redistributed here: the supplement's own licence is not stated separately. To
+  rerun Part C, download Data S1 from the article (Europe PMC or Wiley) as
+  `IJC-156-1509-s002.pdf` into this folder, check the sha256 above, then `make mouhanna`.
+  The derived results (`results/mouhanna_detect.json`) are committed.

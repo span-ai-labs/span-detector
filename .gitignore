@@ -11,3 +11,10 @@ venv/
 *.synctex.gz
 *.fls
 *.fdb_latexmk
+
+# Source supplement and the table parsed from it are not redistributed (licence of the
+# supplement unconfirmed). Fetch it per data/mouhanna2025/README.md.
+data/mouhanna2025/*.pdf
+results/mouhanna_draws.csv
+results/tracerx_quant_quick.json
+.ipynb_checkpoints/

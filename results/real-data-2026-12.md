@@ -7,7 +7,7 @@ does not beat it anywhere. In the metastatic breast set, both lose to the simple
 
 Everything below was pre-registered in `prereg/2026-12-tracerx-quantitative.md`. That
 file was committed before any detector in it was run, and its amendment and addendum
-were also committed before their runs (git log: `176a56b`, `e69756d`, `23992c1`).
+were also committed before their runs (git log: `176a56b`, `e69756d`, `dfcb23f`).
 
 ## 1. What was tested
 
@@ -158,7 +158,7 @@ The metastatic 4/13 flags all fired at day 28 and are persistence, not emergence
 ## 5. Reproduce
 
 ```bash
-/usr/local/bin/python3 scripts/tracerx_quant.py      # Part A + B, ~5 min
-/usr/local/bin/python3 scripts/mouhanna_parse.py     # needs poppler pdftotext
-/usr/local/bin/python3 scripts/mouhanna_detect.py
+make reproduce     # Parts A and B, about 5 min on a laptop CPU, then checks the numbers above
+make quick         # same analysis with fewer resamples, about 1 min
+make mouhanna      # Part C; needs the source PDF (data/mouhanna2025/README.md) and poppler
 ```

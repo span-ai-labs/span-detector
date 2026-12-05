@@ -21,13 +21,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 import tracerx_realdata as TR  # noqa: E402  (cohort + harness, unchanged)
 
-OUT = os.path.join(ROOT, "results", "tracerx_quant.json")
+# --quick (or SPAN_QUICK=1): fewer resamples for a first look. Point estimates are
+# identical; intervals are noisier. Writes a separate file so the canonical
+# pre-registered result is never overwritten by a quick run.
+QUICK = "--quick" in sys.argv or os.environ.get("SPAN_QUICK") == "1"
+OUT = os.path.join(ROOT, "results",
+                   "tracerx_quant_quick.json" if QUICK else "tracerx_quant.json")
 M_DEFAULT = 7
 R_GRID = np.array([0.0, np.log(2) / 120, np.log(2) / 60, np.log(2) / 30])  # per day
 A_GRID = np.logspace(-2, 5, 121)                                          # ppm
 N_SPLITS, SPLIT_SEED = 200, 2026
 N_BOOT, BOOT_SEED = 1000, 2027
 N_BOOT_B, BOOT_B_SEED = 2000, 2028
+if QUICK:
+    N_SPLITS, N_BOOT, N_BOOT_B = 20, 100, 200
 
 
 # ---------------------------------------------------------------- likelihood
