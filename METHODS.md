@@ -207,7 +207,8 @@ serial-biomarker dataset before claiming anything in oncology:
   — fine for diagnostic classification, useless for trajectories. Don't lean on
   them for this claim.
 
-**Layer C — your moat.** Tata + Krishnamurthy's prospective Huntsman arm produce
+**Layer C — your moat.** Real longitudinal partner data (working together with
+Tata Memorial on longitudinal data; the prospective US study in design) produces
 the paired *serial-ctDNA → resistance-mechanism → outcome* sequences that exist
 nowhere public. That's the asset; Layers A–B only de-risk the method around it.
 
@@ -225,7 +226,7 @@ representation beats snapshot under realistic noise; that the lead-time metric
 behaves; that the competing-risks head calibrates. This de-risks *the method*.
 
 **Cannot:** the real effect size, real mechanism frequencies in *your* cohort,
-real assay noise structure, or clinical utility. Those require Tata/Huntsman.
+real assay noise structure, or clinical utility. Those require real partner data (Tata longitudinal data, the prospective US study).
 **Never present §5 numbers as anything but synthetic.** They prove the math is
 sound, not that the product works on patients — that's what the pilots are for.
 

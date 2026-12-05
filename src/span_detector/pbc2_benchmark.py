@@ -12,7 +12,7 @@ longitudinal medical dataset -- PBC2 (Mayo Clinic primary biliary cirrhosis;
 It is a METHOD analogue, not an oncology result: it shows that "read the
 trajectory of serial labs" beats "read only the latest visit" on real serial
 patient data, exactly as the theory predicts. The cancer-specific claim still
-belongs to your Tata/Huntsman cohorts.
+belongs to real partner cohorts.
 
 Data: auton_survival/datasets/pbc2.csv  (Mayo Clinic; public; bundled in the
 `auton-survival` package). Saved locally at ../data/pbc2.csv.

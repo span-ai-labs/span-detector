@@ -43,7 +43,7 @@ import numpy as np
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _ROOT = os.path.dirname(_HERE)
-sys.path.insert(0, os.path.join(_ROOT, "src", "Span AI"))
+sys.path.insert(0, os.path.join(_ROOT, "src", "span_detector"))
 
 import cpblg as C  # noqa: E402
 from cpblg_benchmark import (  # noqa: E402

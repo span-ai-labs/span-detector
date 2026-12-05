@@ -43,7 +43,7 @@ from collections import defaultdict
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "src", "Span AI"))
+sys.path.insert(0, os.path.join(ROOT, "src", "span_detector"))
 import cpblg as C  # noqa: E402  (published detector, unmodified)
 
 DATA = os.path.join(ROOT, "data", "tracerx", "MRDv6.tsv")

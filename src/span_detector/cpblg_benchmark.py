@@ -20,7 +20,7 @@ Protocol (pure decision rules; no learned model, nothing to overfit):
      fraction of alarms raised while the driver variant is STILL BELOW LoD
      (a pre-detection flag, which a value rule cannot produce by construction).
 
-Run:  cd "src/Span AI" && python cpblg_benchmark.py
+Run:  cd src/span_detector && python cpblg_benchmark.py
 """
 from __future__ import annotations
 import json, os, numpy as np
