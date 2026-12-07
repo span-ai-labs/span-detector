@@ -18,3 +18,5 @@ data/mouhanna2025/*.pdf
 results/mouhanna_draws.csv
 results/tracerx_quant_quick.json
 .ipynb_checkpoints/
+results/vhio_nadir_synthetic.json
+results/vhio_nadir_quick.json
